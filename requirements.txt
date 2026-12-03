@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-text-splitters
+langchain_experimental
+
+langchain-google-genai
+langchain-groq
+
+streamlit
+youtube-transcript-api

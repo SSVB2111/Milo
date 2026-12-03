@@ -1,0 +1,14 @@
+1. first we need to create a python env
+(first venv is for downloading virtual env and 2nd venv for naming that file)
+
+2.  venv\Scripts\activate -> now we are activating the env  
+
+
+3. create requirement.txt for downloading dependencies -> pip install -r requirements.txt
+
+RAG can be created by GenAI and AgenticAI here we are making it by GenAI
+
+4. Create 1.ChatModels inside that create gemini.py
+// we'll be calling the LLM api keys as we cannot run the LLMs over our computer 
+// get Api Key trhough google AI Studio
+// in gemini.py we got a model gave it a prompt -> who is ms dhoni?
